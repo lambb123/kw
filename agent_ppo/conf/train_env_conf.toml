@@ -1,0 +1,27 @@
+[env_conf]
+# 训练使用的地图
+map = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+# 是否随机抽取地图
+map_random = false
+
+# 宝箱数量：10个
+treasure_count = 10
+
+# 加速buff数量：2个
+buff_count = 2
+
+# 加速buff刷新时间：200步
+buff_cooldown = 200
+
+# 技能冷却步数：200步 (对应你提到的 talent_cooldown)
+talent_cooldown = 200
+
+# 第二个怪物出现间隔：200步 (这是关键修改点)
+monster_interval = 200
+
+# 怪物加速增益时间：300步 (这是关键修改点)
+monster_speedup = 300
+
+# 最大步数：1000步
+max_step = 1000
